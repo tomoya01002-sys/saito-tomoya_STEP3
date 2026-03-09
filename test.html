@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>世界一甘いお店</title>
+        <link rel="stylesheet" href="test.css">
+    </head>
+
+    <body>
+
+        <header>
+            <h2>世界一甘いお店</h2>
+        </header>
+
+        <div class="container">
+
+        <nav class="sidebar">
+            <ul>
+                <li><a href="#">トップ</a></li>
+                <li><a href="#">新着情報</a></li>
+                <li><a href="#">おすすめのスイーツ</a></li>
+                <li><a href="#">お問い合わせ</a></li>
+            </ul>
+        </nav>
+
+            <main class="main">
+
+                <form>
+
+                    <table class="form-table">
+
+                    <tr>
+                        <th>お名前</th>
+                        <td><input type="text" name="name" size="40"></td>
+                    </tr>
+
+                    <tr>
+                            <th>お近くのお店</th>
+                        <td>
+                            <select name="shop">
+                                <option>北海道・東北</option>
+                                <option>関東</option>
+                                <option>中部</option>
+                                <option>関西</option>
+                                <option>中国・四国</option>
+                                <option>九州・沖縄</option>
+                            </select>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>電話</th>
+                        <td><input type="text" name="tel" size="40"></td>
+                    </tr>
+
+                    <tr>
+                        <th>電話番号</th>
+                        <td><input type="text" name="phone" size="40"></td>
+                    </tr>
+
+                    <tr>
+                        <th>メールアドレス</th>
+                        <td><input type="text" name="mail" size="40"></td>
+                    </tr>
+
+                    <tr>
+                        <th>お問い合わせ種別</th>
+                        <td>
+                            <label><input type="radio" name="type"> 商品について</label>
+                            <label><input type="radio" name="type"> 従業員について</label>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <th>お問い合わせ内容</th>
+                        <td>
+                            <textarea name="message" cols="30" rows="5" placeholder="詳細を入力してください"></textarea>
+                        </td>
+                    </tr>
+
+                    </table>
+
+                    <div class="submit-area">
+                    <input type="submit" value="送信">
+                    </div>
+
+                </form>
+
+            </main>
+
+        </div>
+
+        <footer>
+            <p>© 世界一甘いお店</p>
+        </footer>
+
+    </body>
+</html>
